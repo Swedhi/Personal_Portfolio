@@ -1,6 +1,6 @@
 # Sneha Pal — Backend & GeoAI Engineer Portfolio
 
-> Live Demo: [https://swedhi.github.io/Portfolio/](https://swedhi.github.io/Portfolio/) *(or your custom repository name)*
+> Live Demo: [https://swedhi.github.io/Portfolio/](https://swedhi.github.io/Personal_Portfolio/)
 
 Personal portfolio website of **Sneha Pal**, Computer Science student (B.Tech CSE 2023–2027) and Backend & GeoAI Engineer. Built with pure HTML5, CSS3, and modern JavaScript, styled with an architectural dark charcoal and cadmium orange design system.
 
@@ -37,9 +37,4 @@ Personal portfolio website of **Sneha Pal**, Computer Science student (B.Tech CS
    git push -u origin main
    ```
 
-2. **Enable GitHub Pages**:
-   - Go to your repository on GitHub (`https://github.com/Swedhi/Portfolio`).
-   - Click on **Settings** -> **Pages** (in the left sidebar).
-   - Under **Build and deployment** -> **Source**, select **Deploy from a branch**.
-   - Under **Branch**, select `main` branch and `/ (root)` folder, then click **Save**.
-   - Your site will be live at `https://swedhi.github.io/Portfolio/` in ~1-2 minutes!
+
