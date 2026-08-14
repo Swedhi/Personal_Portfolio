@@ -1,0 +1,13 @@
+# OS junk files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+
+# Temporary scratch files
+scratch/
+*.log

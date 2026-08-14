@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sneha Pal — Backend & GeoAI Engineer</title>
+  <meta name="description" content="Portfolio of Sneha Pal, a Computer Science student and Backend & GeoAI Engineer specializing in Java, Python, Spring Boot, REST APIs, and satellite hazard modeling.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <nav class="nav" aria-label="Main Navigation">
+      <a href="#top" class="logo">SNEHA<span class="dot">.</span>PAL</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#geoai-sim">GeoAI Sandbox</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="terminal-trigger-btn" id="terminalTriggerBtn" title="Open Developer Terminal">
+          <span>&gt;_</span> Terminal
+        </button>
+        <a href="#contact" class="nav-cta">Contact</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="top">
+    <div class="contour-bg" aria-hidden="true">
+      <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+        <g fill="none" stroke="#ff851b" stroke-width="1.2">
+          <path d="M -50 620 Q 200 550 400 610 T 900 580 T 1300 640" opacity="0.45"/>
+          <path d="M -50 660 Q 220 580 420 650 T 920 615 T 1300 680" opacity="0.3"/>
+          <path d="M -50 700 Q 240 610 440 690 T 940 650 T 1300 720" opacity="0.2"/>
+        </g>
+        <g fill="none" stroke="#ffffff" stroke-width="0.8">
+          <path d="M -50 100 Q 250 40 480 110 T 1000 70 T 1300 130" opacity="0.2"/>
+          <path d="M -50 150 Q 270 80 500 160 T 1020 120 T 1300 180" opacity="0.12"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="wrap hero-inner">
+      <div>
+        <div class="eyebrow"><span class="hero-coords">26.8467° N, 80.9462° E — LUCKNOW</span></div>
+        <div class="hero-title-group">
+          <h1 class="outlined-title">SNEHA</h1>
+          <h1 class="solid-title">PAL</h1>
+        </div>
+        <div class="role-line" id="roleLine">
+          Focus: <span id="roleText" class="role-text">Backend Engineer</span><span class="cursor"></span>
+        </div>
+        <p class="lede">B.Tech CSE student building resilient backend systems and geospatial AI pipelines — from RESTful APIs to wildfire risk models.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+      </div>
+
+      <!-- Profile Picture Card -->
+      <div class="hero-profile-container">
+        <div class="hero-profile-card">
+          <img src="assets/profile/Picture.jpeg" alt="Sneha Pal - Backend & GeoAI Engineer">
+          <div class="hero-profile-badge">
+            <span class="pulse-dot"></span> Open to opportunities
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue"><span class="line"></span>SCROLL</div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow">01 / About</div>
+        <h2>Grounded in code,<br>mapped to the real world.</h2>
+        <p>I'm <strong>Sneha Pal</strong>, a Computer Science undergraduate at Shri Ramswaroop Memorial University, Lucknow, with a strong foundation in <strong>Java, Python, and Data Structures & Algorithms</strong>.</p>
+        <p>My work spans two directions that meet in the middle: <strong>backend development</strong> — building secure REST APIs, authentication systems, and full-stack platforms with Spring Boot and React — and <strong>GeoAI</strong>, where I process satellite imagery and spatial data to model hazards like wildfires, seismic risk, and urban heat.</p>
+        <p>I like problems that need both rigorous engineering and careful data handling.</p>
+      </div>
+      <div class="info-card">
+        <div class="title">// System Info</div>
+        <div class="info-row"><span>Location</span><span>Lucknow, India</span></div>
+        <div class="info-row"><span>Focus</span><span>Backend + GeoAI</span></div>
+        <div class="info-row"><span>Degree</span><span>B.Tech CSE, 2023–2027</span></div>
+        <div class="info-row"><span>CGPA</span><span>7.93 / 10</span></div>
+        <div class="info-row"><span>Languages</span><span>Java, Python</span></div>
+        <div class="info-row"><span>Status</span><span style="color:var(--orange); font-weight:600;">Open to opportunities</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEOAI INTERACTIVE SIMULATION SANDBOX -->
+  <section id="geoai-sim">
+    <div class="wrap">
+      <div class="eyebrow">02 / GeoAI Interactive Sandbox</div>
+      <h2 style="font-size:clamp(30px,4vw,44px); color:var(--white);">Live Spatial Risk Visualizer</h2>
+      <p style="color:var(--muted); max-width:600px; margin-top:8px;">Interactive demonstration of spatial deep learning and satellite hazard algorithms (FIRMS, NDVI, SUEWS) developed during GeoAI research.</p>
+      
+      <div class="geoai-sandbox">
+        <div class="sandbox-header">
+          <div class="sandbox-title">
+            <span style="color:var(--orange)">[GIS SIM]</span> <span id="simLayerName">NASA FIRMS & FWI Wildfire Pipeline</span>
+          </div>
+          <div class="sandbox-controls">
+            <button class="sim-tab-btn active" data-mode="wildfire">FIRMS & FWI Wildfire</button>
+            <button class="sim-tab-btn" data-mode="ndvi">NDVI Satellite</button>
+            <button class="sim-tab-btn" data-mode="urbanheat">Urban Heat (SUEWS)</button>
+          </div>
+        </div>
+
+        <div class="sim-canvas-wrapper">
+          <canvas id="geoaiCanvas"></canvas>
+          <div class="sim-overlay">
+            <div class="sim-overlay-item">
+              <span>Latitude</span>
+              <div id="simLat">26.8467° N</div>
+            </div>
+            <div class="sim-overlay-item">
+              <span>Longitude</span>
+              <div id="simLon">80.9462° E</div>
+            </div>
+            <div class="sim-overlay-item">
+              <span>Risk Metric</span>
+              <div id="simMetricVal" style="color:var(--orange)">48.4 FWI</div>
+            </div>
+            <div class="sim-overlay-item">
+              <span>Engine</span>
+              <div>TorchGeo + GeoPandas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="eyebrow">03 / Experience</div>
+      <h2 style="font-size:clamp(30px,4vw,42px); color:var(--white);">Where I've worked</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-date">JAN 2026 — JUL 2026</span>
+          <h3>AI Engineer Intern</h3>
+          <span class="tl-org">Akiyam Solutions</span>
+          <ul>
+            <li>Developed geospatial data processing workflows using GeoPandas and Shapely for spatial analysis and hazard modeling.</li>
+            <li>Used TorchGeo for geospatial deep learning and satellite imagery processing; configured and validated simulation frameworks including PhysFire, pycsep, OpenQuake, VIC, FloPy, and SUEWS.</li>
+            <li>Built and tested FIRMS, NDVI, and Fire Weather Index (FWI) pipelines for wildfire risk assessment, with automated preprocessing workflows.</li>
+            <li>Integrated PhysFire, Probabilistic Seismic Hazard Analysis (PSHA), and SUEWS Urban Heat Island (UHI) modules into the hazard platform.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION SECTION -->
+  <section id="education">
+    <div class="wrap">
+      <div class="eyebrow">04 / Education</div>
+      <h2 style="font-size:clamp(30px,4vw,42px); color:var(--white); margin-bottom:36px;">Academic background</h2>
+      <div class="edu-card">
+        <div>
+          <h3>B.Tech in Computer Science and Engineering</h3>
+          <span class="tl-org">Shri Ramswaroop Memorial University (Powered by Sunstone), Lucknow · 2023 – 2027</span>
+        </div>
+        <div class="cgpa-badge"><b>7.93</b><span>CGPA / 10</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="eyebrow">05 / Projects</div>
+      <h2 style="font-size:clamp(30px,4vw,42px); color:var(--white);">Things I've built</h2>
+
+      <div class="proj-filter-bar">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="geoai">GeoAI</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+      </div>
+
+      <div class="proj-grid">
+        <!-- Project 1 -->
+        <div class="proj-card" data-category="backend fullstack">
+          <span class="proj-num">01</span>
+          <h3>FreshKart</h3>
+          <p>Full-stack AI-powered grocery delivery platform with secure REST APIs, role-based auth, product management, order processing, and an admin dashboard. Responsive React frontend with cart, wishlist, and checkout.</p>
+          <div class="tag-row">
+            <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React.js</span><span class="tag">PostgreSQL</span>
+          </div>
+          <a class="proj-link" href="https://github.com/Swedhi" target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="proj-card" data-category="backend fullstack">
+          <span class="proj-num">02</span>
+          <h3>AuthFort</h3>
+          <p>Secure user authentication system with hashed passwords, Spring Security and JWT. React-based responsive UI with form validation, protected routes, and real-time feedback, backed by RESTful APIs for RBAC.</p>
+          <div class="tag-row">
+            <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">React</span><span class="tag">MySQL</span>
+          </div>
+          <a class="proj-link" href="https://github.com/Swedhi" target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="proj-card" data-category="geoai">
+          <span class="proj-num">03</span>
+          <h3>GeoAI Wildfire Risk Pipeline</h3>
+          <p>Automated geospatial data pipeline for wildfire risk estimation combining NASA FIRMS thermal anomaly satellite data, NDVI vegetation index maps, and FWI weather variables using TorchGeo and GeoPandas.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">TorchGeo</span><span class="tag">GeoPandas</span><span class="tag">Shapely</span>
+          </div>
+          <a class="proj-link" href="https://github.com/Swedhi" target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="proj-card" data-category="fullstack">
+          <span class="proj-num">04</span>
+          <h3>Personal Portfolio Website</h3>
+          <p>An interactive high-performance portfolio built to showcase projects and skills, featuring live canvas spatial visualizations, lightbox certificate viewer, and a interactive developer terminal.</p>
+          <div class="tag-row">
+            <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+          </div>
+          <a class="proj-link" href="https://github.com/Swedhi" target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="eyebrow">06 / Skills</div>
+      <h2 style="font-size:clamp(30px,4vw,42px); color:var(--white);">Toolbox</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <div class="title">Programming Languages</div>
+          <div class="pill-row"><span class="pill">Java</span><span class="pill">Python</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="title">Frontend</div>
+          <div class="pill-row"><span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">React.js</span><span class="pill">Tailwind CSS</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="title">Backend</div>
+          <div class="pill-row"><span class="pill">Spring Boot</span><span class="pill">Node.js</span><span class="pill">REST APIs</span><span class="pill">JWT Auth</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="title">AI / ML & GeoAI</div>
+          <div class="pill-row"><span class="pill">Geo-Spatial Processing</span><span class="pill">Shapely</span><span class="pill">TorchGeo</span><span class="pill">GeoPandas</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="title">Cloud & DevOps</div>
+          <div class="pill-row"><span class="pill">Docker (Basics)</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="title">Databases</div>
+          <div class="pill-row"><span class="pill">PostgreSQL</span><span class="pill">MySQL</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS & CERTIFICATES SECTION -->
+  <section id="achievements">
+    <div class="wrap">
+      <div class="eyebrow">07 / Achievements & Certifications</div>
+      <h2 style="font-size:clamp(30px,4vw,42px); color:var(--white);">Verified credentials</h2>
+      <p style="color:var(--muted); margin-top:6px;">Click on any certificate card below to view the official credential in high resolution.</p>
+
+      <!-- Certificate Lightbox Grid -->
+      <div class="cert-grid">
+        <!-- Certificate 1 -->
+        <div class="cert-card" 
+             data-cert-img="assets/certificates/PromptEng.jpeg" 
+             data-cert-title="Prompt Engineering for Data Analysis — Udemy (2026)" 
+             data-cert-desc="Python, Pandas & ChatGPT for automating data workflows and generating analytical insights.">
+          <div class="cert-img-wrapper">
+            <img src="assets/certificates/PromptEng.jpeg" alt="Prompt Engineering Certificate">
+            <div class="cert-overlay-icon">🔍 Click to Expand</div>
+          </div>
+          <div class="cert-info">
+            <h4>Prompt Engineering</h4>
+            <span>Udemy · 2026</span>
+          </div>
+        </div>
+
+        <!-- Certificate 2 -->
+        <div class="cert-card" 
+             data-cert-img="assets/certificates/AWS-DGL.jpeg" 
+             data-cert-title="AWS-DGL-SS — Math for Machine Learning (2023)" 
+             data-cert-desc="Linear algebra, calculus, and statistics foundations for Machine Learning algorithms.">
+          <div class="cert-img-wrapper">
+            <img src="assets/certificates/AWS-DGL.jpeg" alt="AWS Math for ML Certificate">
+            <div class="cert-overlay-icon">🔍 Click to Expand</div>
+          </div>
+          <div class="cert-info">
+            <h4>Math for ML</h4>
+            <span>AWS-DGL-SS · 2023</span>
+          </div>
+        </div>
+
+        <!-- Certificate 3 -->
+        <div class="cert-card" 
+             data-cert-img="assets/certificates/Scholarship.jpeg" 
+             data-cert-title="Summer Internship & Scholarship Award — Sunstone (2024)" 
+             data-cert-desc="Awarded a prize and academic scholarship during Sunstone Summer Internship 2024.">
+          <div class="cert-img-wrapper">
+            <img src="assets/certificates/Scholarship.jpeg" alt="Sunstone Scholarship Certificate">
+            <div class="cert-overlay-icon">🔍 Click to Expand</div>
+          </div>
+          <div class="cert-info">
+            <h4>Scholarship Award</h4>
+            <span>Sunstone · 2024</span>
+          </div>
+        </div>
+
+        <!-- Certificate 4: Exploring Computers -->
+        <div class="cert-card" 
+             data-cert-img="assets/certificates/ExploringComputers.jpeg" 
+             data-cert-title="Exploring Computers — Infosys Springboard (2023)" 
+             data-cert-desc="Foundational knowledge of computer systems, software architecture, and hardware components.">
+          <div class="cert-img-wrapper">
+            <img src="assets/certificates/ExploringComputers.jpeg" alt="Infosys Exploring Computers Certificate">
+            <div class="cert-overlay-icon">🔍 Click to Expand</div>
+          </div>
+          <div class="cert-info">
+            <h4>Exploring Computers</h4>
+            <span>Infosys Springboard · 2023</span>
+          </div>
+        </div>
+
+        <!-- Certificate 5: Programming using Java -->
+        <div class="cert-card" 
+             data-cert-img="assets/certificates/JavaCert.jpeg" 
+             data-cert-title="Programming using Java — Infosys Springboard (2023)" 
+             data-cert-desc="Core Java concepts, Object-Oriented Programming principles, and algorithm design.">
+          <div class="cert-img-wrapper">
+            <img src="assets/certificates/JavaCert.jpeg" alt="Infosys Java Certificate">
+            <div class="cert-overlay-icon">🔍 Click to Expand</div>
+          </div>
+          <div class="cert-info">
+            <h4>Programming in Java</h4>
+            <span>Infosys Springboard · 2023</span>
+          </div>
+        </div>
+
+        <!-- Certificate 6: Smart India Hackathon SIH 2025 -->
+        <div class="cert-card" 
+             data-cert-img="assets/certificates/SIH_Hackathon.jpeg" 
+             data-cert-title="Smart India Hackathon — SIH 2025 Certificate" 
+             data-cert-desc="Official Certificate of Participation for Smart India Hackathon 2025 (SIH 2025), building innovative solutions for real-world challenges.">
+          <div class="cert-img-wrapper">
+            <img src="assets/certificates/SIH_Hackathon.jpeg" alt="Smart India Hackathon SIH 2025 Certificate">
+            <div class="cert-overlay-icon">🔍 Click to Expand</div>
+          </div>
+          <div class="cert-info">
+            <h4>Smart India Hackathon</h4>
+            <span>SIH 2025 · Ministry of Education</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section">
+    <div class="wrap">
+      <div class="eyebrow">08 / Contact</div>
+      <h2>Let's build something.</h2>
+      <p>Open to internships, collaborations, and backend or GeoAI roles. Drop a message — I usually reply within a day.</p>
+      
+      <div class="email-copy-wrapper">
+        <a href="mailto:snehapal153@gmail.com" class="contact-email">snehapal153@gmail.com</a>
+        <button class="copy-btn" id="copyEmailBtn" title="Copy Email Address">Copy</button>
+      </div>
+
+      <div class="social-row">
+        <a href="https://linkedin.com/in/sneha-pal9792" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Swedhi" target="_blank" rel="noopener">GitHub</a>
+        <a href="tel:+918467965942">+91 84679 65942</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Sneha Pal. Built with HTML5, CSS3 & JavaScript.
+  </footer>
+
+  <!-- LIGHTBOX CERTIFICATE MODAL -->
+  <div class="modal-backdrop" id="certModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close-btn" id="certModalCloseBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-body">
+        <img id="certModalImg" src="" alt="Certificate preview">
+        <h3 id="certModalTitle"></h3>
+        <p id="certModalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- DEVELOPER TERMINAL MODAL -->
+  <div class="modal-backdrop" id="terminalModal" aria-hidden="true">
+    <div class="modal-box terminal-modal">
+      <div class="terminal-header">
+        <div class="terminal-dots">
+          <span class="terminal-dot red"></span>
+          <span class="terminal-dot yellow"></span>
+          <span class="terminal-dot green"></span>
+        </div>
+        <div style="font-size:12px; color:var(--orange);">sneha@geoai-shell: ~</div>
+        <button class="modal-close-btn" id="terminalCloseBtn" aria-label="Close terminal" style="position:static; width:26px; height:26px;">&times;</button>
+      </div>
+      <div class="terminal-content" id="terminalOutput">
+        <div class="terminal-line"><span class="prompt">sneha@geoai:~$</span> welcome to Sneha Pal's developer terminal</div>
+        <div class="terminal-line" style="color:var(--muted)">Type 'help' to see list of available commands (e.g. bio, skills, projects, contact).</div>
+      </div>
+      <div style="padding:12px 20px; background:#101114; border-top:1px solid var(--panel-border)">
+        <div class="terminal-input-row">
+          <span class="prompt" style="color:var(--orange); margin-right:8px;">sneha@geoai:~$</span>
+          <input type="text" id="terminalInput" placeholder="type a command..." autocomplete="off">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toastNotification">
+    <span style="color:var(--orange)">✓</span> <span class="toast-msg">Email address copied to clipboard!</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/geoai-sim.js"></script>
+  <script src="js/certificate-modal.js"></script>
+</body>
+</html>
